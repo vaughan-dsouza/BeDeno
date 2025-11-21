@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1763744990236,
+      "name": "royston",
+      "password": "password",
+      "role": "user"
+    }
+  ],
+  "posts": [],
+  "tokens": []
+}

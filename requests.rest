@@ -1,0 +1,65 @@
+GET http://localhost:4000/users
+
+###
+POST http://localhost:4000/users
+Content-Type: application/json
+
+{
+    "name":"royston",
+    "password":"password"
+}
+###
+POST http://localhost:4000/users/login
+Content-Type: application/json
+
+{
+    "name":"royston",
+    "password":"password"
+}
+
+
+# > {% client.global.set("access_token", response.body.accessToken); %}
+
+###
+GET http://localhost:3000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoicm95c3RvbiIsImlhdCI6MTc2MjA2OTU5NCwiZXhwIjoxNzYyMDY5NjE0fQ.e6xY5NdfMv2yNzP9UBcDapoad6tx9ppX5s3hklPv30Q
+
+###
+POST http://localhost:4000/token
+Content-Type: application/json
+
+{
+    "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoicm95c3RvbiIsImlhdCI6MTc2MjA2OTE3N30.1sxpINyluZXVg_zc5-EjQe_Ij0KAE9w4FwQQRNAmze0"
+}
+
+###
+POST http://localhost:3000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoicm95c3RvbiIsImlhdCI6MTc2MjA2OTU5NCwiZXhwIjoxNzYyMDY5NjE0fQ.e6xY5NdfMv2yNzP9UBcDapoad6tx9ppX5s3hklPv30Q
+Content-Type: application/json
+
+{
+    "name":"royston",
+    "title":"Sunday"
+}
+
+###
+GET  http://localhost:4000/db/tokens
+
+###
+GET  http://localhost:5000/posts
+
+###
+POST http://localhost:5000/users
+Content-Type: application/json
+
+{
+    "name":"kyle",
+    "password":"1236"
+}
+
+###
+GET  http://localhost:5000/users
+
+###
+GET http://localhost:4000/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoicm95c3RvbiIsImlhdCI6MTc2MjEwNDYyMCwiZXhwIjoxNzYyMTA1ODIwfQ.PTYcxeYZB8S9l5MS3whS9ToA5QbTINSmKTpdKpFo_Rk
